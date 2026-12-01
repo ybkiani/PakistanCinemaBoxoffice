@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T18:28:10+05:00",
+  "last_updated": "2026-12-02T01:55:39+05:00",
   "update_status": "success",
   "sources": [
     {
@@ -28,7 +28,7 @@
       "name": "Showtimes.pk",
       "url": "https://www.showtimes.pk/",
       "ok": true,
-      "candidates": 16
+      "candidates": 15
     },
     {
       "name": "Cinepax",
@@ -40,7 +40,7 @@
       "name": "Universal Cinemas",
       "url": "https://universalcinemas.com/Browsing/Movies/NowShowing",
       "ok": true,
-      "candidates": 28
+      "candidates": 27
     },
     {
       "name": "ME Cinemas",
