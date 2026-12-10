@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T21:29:47+05:00",
+  "last_updated": "2026-12-10T23:00:26+05:00",
   "update_status": "success",
   "sources": [
     {
@@ -28,7 +28,7 @@
       "name": "Showtimes.pk",
       "url": "https://www.showtimes.pk/",
       "ok": true,
-      "candidates": 14
+      "candidates": 16
     },
     {
       "name": "Cinepax",
@@ -52,7 +52,7 @@
       "name": "CineStar",
       "url": "https://cinestar.pk/Browsing/Movies/NowShowing",
       "ok": true,
-      "candidates": 12
+      "candidates": 9
     }
   ],
   "movies": [
