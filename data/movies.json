@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T23:01:31+05:00",
+  "last_updated": "2026-12-13T22:30:23+05:00",
   "update_status": "success",
   "sources": [
     {
@@ -28,7 +28,7 @@
       "name": "Showtimes.pk",
       "url": "https://www.showtimes.pk/",
       "ok": true,
-      "candidates": 27
+      "candidates": 28
     },
     {
       "name": "Cinepax",
@@ -40,7 +40,7 @@
       "name": "Universal Cinemas",
       "url": "https://universalcinemas.com/Browsing/Movies/NowShowing",
       "ok": false,
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "ME Cinemas",
