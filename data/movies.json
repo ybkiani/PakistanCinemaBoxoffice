@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T14:06:18+05:00",
+  "last_updated": "2026-12-20T14:16:14+05:00",
   "update_status": "success",
   "sources": [
     {
@@ -39,8 +39,8 @@
     {
       "name": "Universal Cinemas",
       "url": "https://universalcinemas.com/Browsing/Movies/NowShowing",
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "candidates": 8
     },
     {
       "name": "ME Cinemas",
