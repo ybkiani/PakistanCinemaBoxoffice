@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T15:09:45+05:00",
+  "last_updated": "2026-12-28T16:16:56+05:00",
   "update_status": "success",
   "sources": [
     {
@@ -45,8 +45,8 @@
     {
       "name": "ME Cinemas",
       "url": "https://www.mecinemas.com/movies.php",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>"
+      "ok": true,
+      "candidates": 30
     },
     {
       "name": "CineStar",
