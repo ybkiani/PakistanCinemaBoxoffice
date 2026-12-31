@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T15:38:42+05:00",
+  "last_updated": "2026-12-31T15:43:11+05:00",
   "update_status": "success",
   "sources": [
     {
@@ -46,7 +46,7 @@
       "name": "ME Cinemas",
       "url": "https://www.mecinemas.com/movies.php",
       "ok": true,
-      "candidates": 29
+      "candidates": 31
     },
     {
       "name": "CineStar",
