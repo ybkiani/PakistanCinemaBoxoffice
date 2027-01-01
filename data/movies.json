@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T15:43:11+05:00",
+  "last_updated": "2027-01-01T15:57:33+05:00",
   "update_status": "success",
   "sources": [
     {
@@ -28,7 +28,7 @@
       "name": "Showtimes.pk",
       "url": "https://www.showtimes.pk/",
       "ok": true,
-      "candidates": 7
+      "candidates": 10
     },
     {
       "name": "Cinepax",
@@ -40,7 +40,7 @@
       "name": "Universal Cinemas",
       "url": "https://universalcinemas.com/Browsing/Movies/NowShowing",
       "ok": true,
-      "candidates": 18
+      "candidates": 20
     },
     {
       "name": "ME Cinemas",
@@ -51,8 +51,8 @@
     {
       "name": "CineStar",
       "url": "https://cinestar.pk/Browsing/Movies/NowShowing",
-      "ok": true,
-      "candidates": 6
+      "ok": false,
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ],
   "movies": [
